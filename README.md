@@ -50,6 +50,6 @@ This starts the watcher each time the selected user signs in.
    ```text
    powershell.exe
    ```
-4.Set Add arguments to:  
-  ```text 
-  -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\Users\Admin\Documents\DownloadOrganizer\W
+4. Set Add arguments to:
+   ```text 
+   -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\Users\Admin\Documents\DownloadOrganizer\W
