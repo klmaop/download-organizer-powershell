@@ -13,7 +13,6 @@ A PowerShell project that sorts files in your Windows Downloads folder by file t
 | Archives | `.zip`, `.7z`, `.rar`, `.tar`, `.gz` |
 | Other | Extensions not listed above, including `.exe` |
 
-The organizer sorts files directly inside Downloads. It doesn’t scan files inside subfolders.
 
 ## Files
 
