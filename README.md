@@ -21,7 +21,7 @@ A PowerShell project that sorts files in your Windows Downloads folder by file t
 
 ## Automatic sorting at sign-in
 
-Windows Task Scheduler starts the watcher in the background when you sign in. You don’t need to open a PowerShell window and leave it running.
+Windows Task Scheduler starts the watcher in the background when you sign in. 
 
 ### Task settings
 
